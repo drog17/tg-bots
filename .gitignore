@@ -1,0 +1,9 @@
+# Игнорировать env-файлы
+.env
+.env.local
+.env.development
+.env.production
+
+# Пример: игнорировать ключи, пароли, токены
+*.key
+*.pem
